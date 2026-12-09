@@ -16,7 +16,7 @@ render = true
 character = "╎"
 
 [editor.inline-diagnostics]
-cursor-line = "warning"
+cursor-line = "hint"
 
 [editor.soft-wrap]
 enable = true
@@ -24,8 +24,7 @@ enable = true
 [keys.normal]
 tab = "move_parent_node_end"
 S-tab = "move_parent_node_start"
-S-s = ":w"
-S-x = ":q"
+S-d = ":w"
 
 [keys.insert]
 S-tab = "move_parent_node_start"
